@@ -1,0 +1,3 @@
+This is a simple sentence. It has some words and a punctuation mark.
+Another line for testing.
+Numbers like 12345 might appear within text.

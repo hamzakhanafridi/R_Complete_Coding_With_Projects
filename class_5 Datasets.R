@@ -29,7 +29,7 @@ setwd()   # setting yoru working directory es me ap working directory be set kar
 #for reading json you have to install jsonlite
 
 
-install.packages('readr')
+install.packages('tidyverse')
 library(readr)
 readr
 readr(readr_example('mtcars'))
