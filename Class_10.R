@@ -1,0 +1,1 @@
+# This is the lecture related to ggplot2  in which we are visuallizing the data in R
